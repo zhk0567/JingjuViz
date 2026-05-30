@@ -1,0 +1,36 @@
+ChinaVis 2026 赛道1-I 提交清单
+================================
+
+1. 官方答卷（任务一五题）
+   docs/submission/1-I_answerSheet_filled.docx
+
+2. 作品说明（Word/PDF，需自行导出或合并报告）
+   docs/report/*.md
+   docs/figures/task*.png
+
+3. 演示视频（≤5 分钟，MP4 ≤50MB）
+   请录屏：/app.html 交互流程 + /creative.html 创意叙事
+   推荐 OBS / Win+G，ffmpeg 压缩：
+   ffmpeg -i raw.mp4 -c:v libx264 -crf 28 -preset fast -c:a aac -b:a 128k docs/submission/demo.mp4
+
+4. 代表图 JPG ≤20MB
+   docs/submission/submission_representative.jpg
+
+5. 任务二创意解读 PDF <10MB
+   docs/submission/task2_creative.pdf
+
+6. 在线提交
+   https://s99x45wjic.jiandaoyun.com/f/6a0ae5b7d2ebb735eedc664e
+
+7. 报名（6月7日前）
+   https://s99x45wjic.jiandaoyun.com/f/6a0ae5b7d2ebb735eedc664d
+
+8. 质量门禁
+   npm run validate
+   （校验 25 图、报告字数、dashboard 探针）
+
+9. 队名
+   编辑 team.json 后：npm run fill-answer-sheet
+
+备注：任务一为主、任务二为创意延展，提交时在摘要中说明。
+demo.mp4 需人工录屏，无法自动生成。

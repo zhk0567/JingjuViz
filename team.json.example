@@ -1,0 +1,9 @@
+{
+  "team_name": "请填写参赛队名称",
+  "member_line_1": "队长姓名，单位，真实邮箱，队长",
+  "consistent_with_registration": "是",
+  "student_team": "是",
+  "tools_used": "Python、Vite、React、D3.js、ECharts、PyMuPDF、scikit-learn、jieba；自研 JingjuViz 京剧剧本可视分析系统",
+  "person_days": "45",
+  "allow_publish": "是"
+}

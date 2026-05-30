@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-creative/
+__pycache__/
+*.pyc
+.env
+data/raw/**/*.pdf
+*.bak
+# Raw competition zips (several archives exceed GitHub 100MB file limit)
+赛题1-I京剧数据集/
+.DS_Store
+*.log
+docs/submission/*.mp4

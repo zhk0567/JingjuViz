@@ -1,0 +1,50 @@
+:root {
+  --bg: #1a1410;
+  --panel: #2a2018;
+  --gold: #c9a227;
+  --red: #b83232;
+  --cream: #f5e6c8;
+  --muted: #9a8a7a;
+  font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--cream);
+  min-height: 100vh;
+}
+
+a {
+  color: var(--gold);
+}
+
+button,
+select {
+  font-family: inherit;
+  background: var(--panel);
+  color: var(--cream);
+  border: 1px solid var(--gold);
+  border-radius: 4px;
+  padding: 6px 10px;
+}
+
+button:hover {
+  background: #3a3028;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid #443830;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+h1, h2, h3 {
+  color: var(--gold);
+  font-weight: 600;
+}

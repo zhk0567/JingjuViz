@@ -1,0 +1,37 @@
+{
+  "name": "jingju-viz",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "python run.py",
+    "dev": "python run.py",
+    "build": "vite build",
+    "catalog": "python tools/python/build_catalog.py",
+    "parse": "python tools/python/parse_pdfs.py --resume",
+    "reparse": "python tools/python/parse_pdfs.py --force",
+    "validate": "python tools/python/validate_pipeline.py",
+    "precompute": "python tools/python/precompute.py",
+    "figures": "python tools/python/generate_figures.py",
+    "export-report": "python tools/python/export_report.py",
+    "fill-answer-sheet": "python tools/python/fill_answer_sheet.py",
+    "submission-pack": "python tools/python/build_submission.py",
+    "deliver": "npm run submission-pack",
+    "test:words": "python tools/python/count_report_chars.py --strict"
+  },
+  "dependencies": {
+    "d3": "^7.9.0",
+    "echarts": "^5.5.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.1.0"
+  },
+  "devDependencies": {
+    "@types/d3": "^7.4.3",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "~5.7.2",
+    "vite": "^6.2.0"
+  }
+}

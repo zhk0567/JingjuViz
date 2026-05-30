@@ -1,0 +1,33 @@
+.creative-scroll {
+  scroll-snap-type: y mandatory;
+  overflow-y: auto;
+  height: 100vh;
+}
+
+.creative-section {
+  scroll-snap-align: start;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.creative-section h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.creative-section p {
+  max-width: 640px;
+  line-height: 1.8;
+  color: var(--cream);
+}
+
+.creative-stat {
+  font-size: 4rem;
+  color: var(--red);
+  font-weight: 700;
+}

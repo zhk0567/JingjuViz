@@ -1,0 +1,68 @@
+.app-layout {
+  display: grid;
+  grid-template-columns: minmax(240px, 280px) 1fr minmax(240px, 300px);
+  gap: 12px;
+  padding: 12px;
+  min-height: 100vh;
+}
+
+.app-input {
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 6px 8px;
+  font-family: inherit;
+  background: var(--panel);
+  color: var(--cream);
+  border: 1px solid #443830;
+  border-radius: 4px;
+}
+
+.app-side h3 {
+  margin: 12px 0 6px;
+  font-size: 0.95rem;
+}
+
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.tag {
+  background: #3a3028;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.char-list {
+  padding-left: 0;
+  list-style: none;
+  font-size: 13px;
+  margin: 0;
+}
+
+.char-list li {
+  margin-bottom: 4px;
+}
+
+.char-list .hd {
+  color: var(--gold);
+  margin-left: 6px;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: var(--cream);
+  cursor: pointer;
+  padding: 0;
+  font: inherit;
+  text-decoration: underline;
+}
+
+@media (max-width: 960px) {
+  .app-layout {
+    grid-template-columns: 1fr;
+  }
+}
